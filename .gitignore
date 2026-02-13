@@ -1,0 +1,9 @@
+npm-debug.log*
+pnpm-debug.log*
+
+node_modules
+dist
+
+# Editor directories and files
+.idea
+.DS_Store
